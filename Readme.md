@@ -51,6 +51,30 @@ The raw dataset was cleaned and standardized before being imported into Power BI
 
 ---
 
+# 📁 Repository Structure
+
+```
+Amazon-Sales-Analysis-Using-PowerBI
+│
+├── README.md
+├── Amazon Sales Dashboard.pbix
+│
+├── Dataset
+│   ├── Amazon_Sale_Cleaned.csv
+│
+├── Images
+│   ├── Dashboard Preview.png
+│   ├── Data Model.png
+│   ├── Preview with Tooltip.png
+│   ├── Project Workflow.png
+│   ├── Slicers.png
+│   ├── Thumbnail.png
+│   └── Tooltip.png
+│
+└── DAX
+    └── DAX_Measures.sql
+```
+
 # Project Workflow
 
 <p align="center">
@@ -207,32 +231,6 @@ The dashboard also includes:
 - Data Modelling
 - Microsoft Excel
 - SQL Server (for prior data cleaning)
-
----
-
-# 📁 Repository Structure
-
-```
-Amazon-Sales-Analysis-Using-PowerBI
-│
-├── README.md
-├── Amazon Sales Dashboard.pbix
-│
-├── Dataset
-│   ├── Amazon_Sale_Cleaned.csv
-│
-├── Images
-│   ├── Dashboard Preview.png
-│   ├── Data Model.png
-│   ├── Preview with Tooltip.png
-│   ├── Project Workflow.png
-│   ├── Slicers.png
-│   ├── Thumbnail.png
-│   └── Tooltip.png
-│
-└── DAX
-    └── DAX_Measures.sql
-```
 
 ---
 
