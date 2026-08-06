@@ -92,9 +92,11 @@ The dashboard uses reusable DAX measures including:
 - Cancelled Orders
 - Cancellation Percentage
 - Previous Month Revenue
-- Running Revenue
 - Month-over-Month Growth %
-- Year-to-Date (YTD) Revenue
+- Dashboard Title
+- Returned Orders
+- Returned Percentage
+
 
 ---
 
@@ -118,7 +120,6 @@ The dashboard uses reusable DAX measures including:
 - Revenue by State (Map)
 - Top 10 Revenue Generating Products
 - Order Status Distribution
-- Cancellation Trend
 
 ---
 
@@ -132,7 +133,7 @@ Users can filter the dashboard by:
 
 The dashboard also includes:
 
-- Dynamic Dashboard Title
+- Dynamic Slicer Title
 - Reset Filters Button
 - Interactive Tooltips
 
