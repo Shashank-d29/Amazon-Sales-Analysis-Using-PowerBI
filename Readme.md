@@ -1,5 +1,9 @@
 # 📊 Amazon Sales Analysis using Power BI
 
+<p align="center">
+  <img src="Images/Thumbnail.png" width="1000">
+</p>
+
 ## 📌 Project Overview
 
 This project presents an interactive Power BI dashboard built using the Amazon Sales dataset. The objective was to transform raw transactional sales data into meaningful business insights through data cleaning, data modelling, DAX measures, and interactive visualizations.
@@ -44,6 +48,14 @@ The dataset contains transactional sales records including:
 - Courier Status
 
 The raw dataset was cleaned and standardized before being imported into Power BI.
+
+---
+
+# Project Workflow
+
+<p align="center">
+  <img src="Images/Project Workflow.png" width="900">
+</p>
 
 ---
 
@@ -138,12 +150,41 @@ The dashboard also includes:
 - Interactive Tooltips
 
 ---
+# 📷 Dashboard Visuals
 
-# 📷 Dashboard Preview
+##  Dashboard Overview
 
-> *(Add your dashboard screenshot here)*
+<p align="center">
+  <img src="Images/Dashboard Preview.png" width="1000">
+</p>
 
-![Dashboard](Images/Dashboard.png)
+
+## Dashboard Overview with Tooltip
+
+<p align="center">
+  <img src="Images/Preview with Tooltip.png" width="1000">
+</p>
+
+
+## Dashboard Overview with active filters
+
+<p align="center">
+  <img src="Images/Slicers.png" width="1000">
+</p>
+
+
+## Data Model
+
+<p align="center">
+  <img src="Images/Data Model.png" width="1000">
+</p>
+
+
+## Tooltip
+
+<p align="center">
+  <img src="Images/Tooltip.png" width="1000">
+</p>
 
 ---
 
@@ -176,12 +217,18 @@ Amazon-Sales-Analysis-Using-PowerBI
 │
 ├── README.md
 ├── Amazon Sales Dashboard.pbix
-├── Amazon_Sale_Cleaned.csv
+│
+├── Dataset
+│   ├── Amazon_Sale_Cleaned.csv
 │
 ├── Images
-│   ├── Dashboard.png
-│   ├── Data_Model.png
-│   └── Dashboard_Overview.png
+│   ├── Dashboard Preview.png
+│   ├── Data Model.png
+│   ├── Preview with Tooltip.png
+│   ├── Project Workflow.png
+│   ├── Slicers.png
+│   ├── Thumbnail.png
+│   └── Tooltip.png
 │
 └── DAX
     └── DAX_Measures.sql
